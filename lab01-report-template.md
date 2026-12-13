@@ -34,9 +34,9 @@ FROM products;
 
 Результат: Виведено всього 25 назв товарів, їхні ціни
 
-![alt text](image-7.png)
+![alt text](1/image-7.png)
 
-![alt text](image-8.png)
+![alt text](1/image-8.png)
 
 ...
 
@@ -49,7 +49,7 @@ FROM employees;
 Результат: Отримано контакти (ім'я, прізвище, телефон та робочу пошту) всіх 8 співробітників магазину без зайвих службових даних.
 
 
-![alt text](image-9.png)
+![alt text](1/image-9.png)
 
 ...
 
@@ -62,7 +62,7 @@ WHERE city = 'Київ';
 
 Результат: Знайдено 4 клієнтів із Києва (1 фізичну особу та 3 компанії).
 
-![alt text](image-10.png)
+![alt text](1/image-10.png)
 
 ...
 
@@ -75,7 +75,7 @@ WHERE unit_price > 25000;
 
 Результат: Відібрано 13 товарів преміум-сегменту (флагманські смартфони, ноутбуки, телевізори, холодильник та планшет), ціна яких перевищує 25 000 грн.
 
-![alt text](image-11.png)
+![alt text](1/image-11.png)
 
 ...
 
@@ -88,9 +88,9 @@ WHERE order_status = 'delivered';
 
 Результат: Отримано 26 успішно доставлених замовлень за період із січня по липень 2024 року (5 поточних замовлень зі статусами processing, pending та shipped відфільтровані).
 
-![alt text](image-12.png)
+![alt text](1/image-12.png)
 
-![alt text](image-13.png)
+![alt text](1/image-13.png)
 ...
 
 ```sql
@@ -102,7 +102,7 @@ WHERE title ILIKE '%продаж%';
 
 Результат: Знайдено 3 співробітників відділу продажів (усі на посаді «Менеджер з продажу» в Києві, Львові та Харкові).
 
-![alt text](image-14.png)
+![alt text](1/image-14.png)
 
 ...
 
@@ -115,9 +115,9 @@ ORDER BY unit_price ASC;
 
 Результат: Усі 25 товарів вибудувані від мінімальної ціни (699.00 грн) до максимальної (62 999.00 грн).
 
-![alt text](image-15.png)
+![alt text](1/image-15.png)
 
-![alt text](image-16.png)
+![alt text](1/image-16.png)
 ...
 
 ```sql
@@ -129,7 +129,7 @@ ORDER BY contact_name ASC;
 
 Результат: Усіх 15 клієнтів відсортовано за алфавітом за полем contact_name (від «Білоус Дмитро Сергійович» до «Шевченко Віктор Олександрович»).
 
-![alt text](image-17.png)
+![alt text](1/image-17.png)
 
 ...
 
@@ -142,9 +142,9 @@ ORDER BY order_date DESC;
 
 Результат: Отримано хронологічний список із 31 замовлення у зворотному порядку — від серпневих замовлень 2024 року до січневих.
 
-![alt text](image-18.png)
+![alt text](1/image-18.png)
 
-![alt text](image-19.png)
+![alt text](1/image-19.png)
 
 ...
 
@@ -158,7 +158,7 @@ LIMIT 10;
 
 Результат: Виведено топ-10 найдорожчих позицій магазину в діапазоні від 62 999.00 грн до 29 999.00 грн.
 
-![alt text](image-20.png)
+![alt text](1/image-20.png)
 
 ...
 
@@ -172,7 +172,7 @@ LIMIT 5;
 
 Результат: Отримано 5 останніх за датою замовлень (усі оформлені в серпні 2024 року та перебувають на різних етапах виконання).
 
-![alt text](image-21.png)
+![alt text](1/image-21.png)
 
 ...
 
@@ -186,7 +186,7 @@ LIMIT 8;
 
 Результат: Виведено перші 8 записів клієнтів з алфавітного списку (від літери «Б» до літери «М»).
 
-![alt text](image-22.png)
+![alt text](1/image-22.png)
 
 ...
 
@@ -201,7 +201,7 @@ WHERE contact_name LIKE 'Іван%';
 
 Результат: За точним шаблоном 'Іван%' (початок рядка) записів не знайдено, адже в базі ПІБ записані у форматі «Прізвище Ім'я По батькові».
 
-![alt text](image-23.png)
+![alt text](1/image-23.png)
 
 ...
 
@@ -215,7 +215,7 @@ WHERE product_name ILIKE '%phone%'
 
 Результат: Знайдено 1 товар (iPhone 15 128GB Чорний), у назві якого міститься підрядок phone.
 
-![alt text](image-24.png)
+![alt text](1/image-24.png)
 
 ...
 
@@ -245,11 +245,11 @@ WHERE title ILIKE '%менеджер%';
 
 ```
 
-![alt text](image-25.png)
+![alt text](1/image-25.png)
 
-![alt text](image-26.png)
+![alt text](1/image-26.png)
 
-![alt text](image-27.png)
+![alt text](1/image-27.png)
 
 ...
 
@@ -262,7 +262,7 @@ WHERE unit_price > 15000 AND unit_price < 50000;
 
 Результат: Відібрано 14 товарів середнього та верхнього цінового сегментів у заданих межах.
 
-![alt text](image-28.png)
+![alt text](1/image-28.png)
 
 
 ...
@@ -277,7 +277,7 @@ WHERE (city = 'Київ' OR city = 'Львів')
 
 Результат: Знайдено 3 компанії-клієнти з Києва; юридичних осіб зі Львова в таблиці немає.
 
-![alt text](image-29.png)
+![alt text](1/image-29.png)
 
 ...
 
@@ -320,13 +320,13 @@ WHERE NOT (city = 'Харків' OR city = 'Одеса')
 -- Результат: Відібрано 9 клієнтів із західного, центрального та дніпровського регіонів, які приєдналися у 2023 році.
 ```
 
-![alt text](image-30.png)
+![alt text](1/image-30.png)
 
-![alt text](image-31.png)
+![alt text](1/image-31.png)
 
-![alt text](image-32.png)
+![alt text](1/image-32.png)
 
-![alt text](image-33.png)
+![alt text](1/image-33.png)
 
 ...
 
@@ -339,7 +339,7 @@ WHERE city IN ('Київ', 'Харків', 'Одеса', 'Дніпро');
 
 Результат: Знайдено 12 клієнтів із чотирьох зазначених міст.
 
-![alt text](image-34.png)
+![alt text](1/image-34.png)
 
 ...
 
@@ -352,7 +352,7 @@ WHERE unit_price BETWEEN 10000 AND 30000;
 
 Результат: Отримано 10 товарів у діапазоні від 10 000 до 30 000 грн.
 
-![alt text](image-35.png)
+![alt text](1/image-35.png)
 
 ...
 
@@ -401,18 +401,18 @@ WHERE company_name IS NOT NULL;
 
 -- Результат: Виведено 6 корпоративних клієнтів із заповненою назвою компанії.
 ```
-![alt text](image-36.png)
+![alt text](1/image-36.png)
 
-![alt text](image-37.png)
+![alt text](1/image-37.png)
 
-![alt text](image-38.png)
-![alt text](image-39.png)
+![alt text](1/image-38.png)
+![alt text](1/image-39.png)
 
-![alt text](image-40.png)
+![alt text](1/image-40.png)
 
-![alt text](image-41.png)
+![alt text](1/image-41.png)
 
-![alt text](image-42.png)
+![alt text](1/image-42.png)
 ...
 
 ```sql
@@ -460,15 +460,15 @@ WHERE order_status IN ('pending', 'processing')
 
 -- Результат: Знайдено 4 невідправлені замовлення з доставкою в межах 100–500 грн.
 ```
-![alt text](image-43.png)
+![alt text](1/image-43.png)
 
-![alt text](image-44.png)
+![alt text](1/image-44.png)
 
-![alt text](image-45.png)
+![alt text](1/image-45.png)
 
-![alt text](image-46.png)
+![alt text](1/image-46.png)
 
-![alt text](image-47.png)
+![alt text](1/image-47.png)
 ...
 
 ```sql
@@ -511,17 +511,17 @@ LIMIT 4 OFFSET 8;
 
 -- Результат: Отримано третю сторінку списку клієнтів (рядки з 9-го по 12-й).
 ```
-![alt text](image-48.png)
+![alt text](1/image-48.png)
 
-![alt text](image-49.png)
-![alt text](image-50.png)
+![alt text](1/image-49.png)
+![alt text](1/image-50.png)
 
-![alt text](image-51.png)
-![alt text](image-52.png)
+![alt text](1/image-51.png)
+![alt text](1/image-52.png)
 
-![alt text](image-53.png)
+![alt text](1/image-53.png)
 
-![alt text](image-54.png)
+![alt text](1/image-54.png)
 
 ## Висновки
 
